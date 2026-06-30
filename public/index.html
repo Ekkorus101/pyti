@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PYTI 攀岩类型指标</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Pan Yan Type Indicator</p>
+          <h1>PYTI 攀岩类型指标</h1>
+          <p class="intro">四个维度，十六种岩馆人格。测完别太当真，爬不过 V3 不赖测试。</p>
+        </div>
+        <div class="hero-badge" aria-hidden="true">
+          <span>🧗</span>
+          <strong>4D</strong>
+        </div>
+      </section>
+
+      <section id="quiz" class="panel">
+        <div class="progress-row">
+          <span id="progressText">准备中</span>
+          <span id="dimensionText"></span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <h2 id="questionText">正在加载题目...</h2>
+        <div id="options" class="options"></div>
+
+        <div class="actions">
+          <button id="prevButton" class="secondary" type="button">上一题</button>
+          <button id="nextButton" type="button">下一题</button>
+        </div>
+      </section>
+
+      <section id="result" class="panel result-panel hidden" aria-live="polite">
+        <p class="eyebrow">你的 PYTI 类型</p>
+        <div class="type-line">
+          <span id="resultType"></span>
+          <h2 id="resultTitle"></h2>
+        </div>
+        <div id="traitList" class="trait-list"></div>
+        <p id="resultDescription" class="result-description"></p>
+        <blockquote id="catchphrase"></blockquote>
+        <div id="dimensionList" class="dimension-list"></div>
+        <button id="restartButton" type="button">重新测试</button>
+      </section>
+
+      <p id="errorMessage" class="error hidden" role="alert"></p>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

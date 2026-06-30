@@ -1,0 +1,39 @@
+{
+  "dimension": "action",
+  "left": "P",
+  "right": "T",
+  "questions": [
+    {
+      "id": "action-1",
+      "text": "看到一个够不到的远点，你第一反应是？",
+      "options": [
+        { "label": "憋一口气直接硬拉过去", "value": "P" },
+        { "label": "先找脚点和重心，再慢慢送过去", "value": "T" }
+      ]
+    },
+    {
+      "id": "action-2",
+      "text": "同一条线掉了三次后，你会？",
+      "options": [
+        { "label": "说明力量还没给够，再冲一次", "value": "P" },
+        { "label": "拆动作，换脚法，重新读线", "value": "T" }
+      ]
+    },
+    {
+      "id": "action-3",
+      "text": "朋友说你动作有点粗糙，你觉得？",
+      "options": [
+        { "label": "粗糙但有效，能上去就是好动作", "value": "P" },
+        { "label": "动作质量很重要，省力才是王道", "value": "T" }
+      ]
+    },
+    {
+      "id": "action-4",
+      "text": "面对小手点，你更相信？",
+      "options": [
+        { "label": "指力和意志力", "value": "P" },
+        { "label": "身体位置和摩擦角度", "value": "T" }
+      ]
+    }
+  ]
+}

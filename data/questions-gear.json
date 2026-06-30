@@ -1,0 +1,39 @@
+{
+  "dimension": "gear",
+  "left": "G",
+  "right": "M",
+  "questions": [
+    {
+      "id": "gear-1",
+      "text": "去岩馆前，你的包里通常？",
+      "options": [
+        { "label": "鞋、粉、刷子、护具、备用装备都齐了", "value": "G" },
+        { "label": "鞋和粉能找到就行", "value": "M" }
+      ]
+    },
+    {
+      "id": "gear-2",
+      "text": "看到新款攀岩鞋发布，你会？",
+      "options": [
+        { "label": "研究参数，开始心动", "value": "G" },
+        { "label": "我的旧鞋还能再战三年", "value": "M" }
+      ]
+    },
+    {
+      "id": "gear-3",
+      "text": "你怎么看装备对攀爬的影响？",
+      "options": [
+        { "label": "合适装备就是战斗力", "value": "G" },
+        { "label": "人强了什么装备都能爬", "value": "M" }
+      ]
+    },
+    {
+      "id": "gear-4",
+      "text": "粉袋最重要的是？",
+      "options": [
+        { "label": "好看、顺手、最好还有故事", "value": "G" },
+        { "label": "能装粉，不漏就行", "value": "M" }
+      ]
+    }
+  ]
+}

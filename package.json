@@ -1,0 +1,14 @@
+{
+  "name": "pyti",
+  "version": "1.0.0",
+  "description": "PYTI climbing personality test",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

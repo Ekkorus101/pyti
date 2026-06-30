@@ -1,0 +1,39 @@
+{
+  "dimension": "risk",
+  "left": "B",
+  "right": "C",
+  "questions": [
+    {
+      "id": "risk-1",
+      "text": "顶点前最后一步有点虚，你会？",
+      "options": [
+        { "label": "都到这了，先拍上去再说", "value": "B" },
+        { "label": "下来重读，确认安全再试", "value": "C" }
+      ]
+    },
+    {
+      "id": "risk-2",
+      "text": "保护员说“放心冲”，你通常？",
+      "options": [
+        { "label": "立刻冲，摔就摔了", "value": "B" },
+        { "label": "先确认绳子、垫子和落点", "value": "C" }
+      ]
+    },
+    {
+      "id": "risk-3",
+      "text": "新线看起来很吓人但很酷，你会？",
+      "options": [
+        { "label": "越吓人越想第一个试", "value": "B" },
+        { "label": "先看别人爬几遍", "value": "C" }
+      ]
+    },
+    {
+      "id": "risk-4",
+      "text": "冲坠后你的感受更接近？",
+      "options": [
+        { "label": "爽，再来一次", "value": "B" },
+        { "label": "我需要复盘一下刚才发生了什么", "value": "C" }
+      ]
+    }
+  ]
+}

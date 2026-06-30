@@ -1,0 +1,11 @@
+services:
+  pyti:
+    build: .
+    image: pyti:latest
+    container_name: pyti
+    environment:
+      HOST: 0.0.0.0
+      PORT: 3000
+    ports:
+      - "${HOST_PORT:-3000}:3000"
+    restart: unless-stopped

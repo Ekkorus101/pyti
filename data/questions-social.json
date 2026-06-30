@@ -1,0 +1,39 @@
+{
+  "dimension": "social",
+  "left": "S",
+  "right": "L",
+  "questions": [
+    {
+      "id": "social-1",
+      "text": "到岩馆后，你更可能？",
+      "options": [
+        { "label": "先和熟人打招呼，再顺便认识新人", "value": "S" },
+        { "label": "找个角落热身，尽量不被注意", "value": "L" }
+      ]
+    },
+    {
+      "id": "social-2",
+      "text": "别人问你一条线怎么爬，你会？",
+      "options": [
+        { "label": "立刻开始热情讲解", "value": "S" },
+        { "label": "简单说两句，然后继续自己爬", "value": "L" }
+      ]
+    },
+    {
+      "id": "social-3",
+      "text": "你更喜欢哪种攀岩节奏？",
+      "options": [
+        { "label": "一群人互相起哄，一起冲线", "value": "S" },
+        { "label": "自己安静尝试，慢慢解决", "value": "L" }
+      ]
+    },
+    {
+      "id": "social-4",
+      "text": "成功完攀后，你通常？",
+      "options": [
+        { "label": "喊朋友来看回放，顺便庆祝", "value": "S" },
+        { "label": "默默记一下，然后去下一条", "value": "L" }
+      ]
+    }
+  ]
+}
